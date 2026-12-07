@@ -1,0 +1,13 @@
+{
+  "name": "WOL Export",
+  "version": "1.8.0",
+  "releaseDate": "2026-12-07",
+  "changelog": "- Дизайн-система Google Stitch и адаптивный широкий десктопный макет (окно `1160×800`, 2-колоночная сетка для сбора и объединения, светлая и тёмная темы macOS, клавиши `⌘,`/`⌘Y`/`⌘L`/`⌘1`/`⌘2`)\n- Обновлённый логотип WOL Export в стиле macOS squircle\n- Перевод автообновлений на GitHub Releases с проверкой контрольной суммы SHA-256 и резервным `version.json`\n- Полная двуязычная локализация интерфейса, диалогов, ошибок и экспорта (RU / EN)\n- Недавние ссылки (до 5 последних запросов) с названиями, окно «История загрузок» и локальное автосохранение сессии\n- Улучшенное качество Word (.docx): кликабельное «Содержание», шапка происхождения с датой, умное имя файла и быстрые действия\n- Вкладка «Объединение DOCX»: порядок приоритета файлов (↑ / ↓), предпроверка количества статей, отчёт по дублям и единые настройки из ⚙️\n- Пакетный сбор нескольких ссылок, предпросмотр карточек, точечное извлечение библейских стихов и скрытых описаний иллюстраций (`alt`)",
+  "asarDownloadUrl": "https://github.com/razrabmamockin-ux/WOL-Export-releases/releases/download/v1.8.0/app.asar",
+  "asarSha256": "45da6996d13842d57851a9b61426158cc2a24a86336685812bf4d2f624dc6b1f",
+  "downloads": {
+    "mac-arm64": "https://github.com/razrabmamockin-ux/WOL-Export-releases/releases/download/v1.8.0/WOL-Export-macos-arm64-v1.8.0.zip"
+  },
+  "releaseUrl": "https://github.com/razrabmamockin-ux/WOL-Export-releases/releases/tag/v1.8.0",
+  "folderUrl": "https://github.com/razrabmamockin-ux/WOL-Export-releases/releases"
+}
