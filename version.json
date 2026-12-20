@@ -6,7 +6,9 @@
   "asarDownloadUrl": "https://github.com/razrabmamockin-ux/WOL-Export-releases/releases/download/v1.10.0/app.asar",
   "asarSha256": "9eb545ed9f18a8d2e9fa64a1441a1279aef3b69ae9dca5a59afd01bf3757ebce",
   "downloads": {
-    "mac-arm64": "https://github.com/razrabmamockin-ux/WOL-Export-releases/releases/download/v1.10.0/WOL-Export-macos-arm64-v1.10.0.zip"
+    "mac-arm64": "https://github.com/razrabmamockin-ux/WOL-Export-releases/releases/download/v1.10.0/WOL-Export-macos-arm64-v1.10.0.zip",
+    "win-x64-setup": "https://github.com/razrabmamockin-ux/WOL-Export-releases/releases/download/v1.10.0/WOL-Export-Setup-v1.10.0-x64.exe",
+    "win-x64": "https://github.com/razrabmamockin-ux/WOL-Export-releases/releases/download/v1.10.0/WOL-Export-win32-x64-v1.10.0.zip"
   },
   "releaseUrl": "https://github.com/razrabmamockin-ux/WOL-Export-releases/releases/tag/v1.10.0",
   "folderUrl": "https://github.com/razrabmamockin-ux/WOL-Export-releases/releases"
